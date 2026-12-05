@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=14">
+  <link rel="stylesheet" href="style.css?v=15">
   <script src="flower-catalog.js?v=4" defer></script>
   <script src="script.js?v=15" defer></script>
 </head>
@@ -66,6 +66,15 @@
             </select>
           </label>
         </div>
+
+        <section class="shop-widget shop-search-widget">
+          <h2 class="shop-widget-title">Tìm mẫu hoa</h2>
+          <form class="shop-search-form" id="shop-search-form" role="search">
+            <label class="visually-hidden" for="shop-search">Từ khóa tìm kiếm</label>
+            <input id="shop-search" type="search" placeholder="Tên mẫu hoặc loài hoa">
+            <button type="submit">Tìm kiếm</button>
+          </form>
+        </section>
 
         <section class="flower-type-section shop-category" id="calla-lily-section" aria-labelledby="calla-lily-title">
           <div class="shop-category-heading">
@@ -319,15 +328,7 @@
         <p class="shop-empty-state" id="shop-empty-state" hidden>Không tìm thấy mẫu hoa phù hợp.</p>
       </section>
 
-      <aside class="shop-sidebar" aria-label="Tìm kiếm và danh mục mẫu hoa">
-        <section class="shop-widget">
-          <h2 class="shop-widget-title">Tìm mẫu hoa</h2>
-          <form class="shop-search-form" id="shop-search-form" role="search">
-            <label class="visually-hidden" for="shop-search">Từ khóa tìm kiếm</label>
-            <input id="shop-search" type="search" placeholder="Tên mẫu hoặc loài hoa">
-            <button type="submit">Tìm kiếm</button>
-          </form>
-        </section>
+      <aside class="shop-sidebar" aria-label="Danh mục mẫu hoa và tư vấn">
         <section class="shop-widget">
           <h2 class="shop-widget-title">Danh mục</h2>
           <ul class="shop-category-list">

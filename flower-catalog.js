@@ -33,7 +33,8 @@ const flowerCatalog = [
     styles: [
       { title: "Thảo đường hoàng đế đỏ nổi bật", images: ["1796379213275_1898307300997646355_1898307300997646355_c0e7930b5112f4ce5a3e191c221667c5.jpg"] },
       { title: "Thảo đường hoàng đế hồng dáng rủ", images: ["hoa-cuoi-06.jpg"] },
-      { title: "Thảo đường hoàng đế đỏ phối lá xanh", images: ["hoa-cuoi-12.jpg"] }
+      { title: "Thảo đường hoàng đế đỏ phối lá xanh", images: ["hoa-cuoi-12.jpg"] },
+      { title: "Thảo đường hoàng đế trắng ngà", images: ["thaoduonghoangde/1796814527062_1898307300997646355_1898307300997646355_2e2e12703f43abaf5e2b98b06d2da503.jpg"] }
     ]
   },
   {
@@ -86,7 +87,11 @@ const flowerCatalog = [
     styles: [
       { title: "Lan trắng phối hồng môn", images: ["1796379890917_1898307300997646355_1898307300997646355_eb9582ca7c4d560f1fe7e0c868cba522.jpg"] },
       { title: "Lan trắng dáng rủ", images: ["1796379890979_1898307300997646355_1898307300997646355_3cab8a74370f9ba7df25fb2d54067eb9.jpg"] },
-      { title: "Lan tím phối trắng", images: ["1796379890992_1898307300997646355_1898307300997646355_ffb16e545f82e310d34ea961a522ecf9.jpg"] }
+      { title: "Lan tím phối trắng", images: ["1796379890992_1898307300997646355_1898307300997646355_ffb16e545f82e310d34ea961a522ecf9.jpg"] },
+      { title: "Lan hồ điệp trắng phối hồng môn", images: ["lanhodiep/1796814147205_1898307300997646355_1898307300997646355_a6afe5a337afb25da9d36099d886b0ea.jpg"] },
+      { title: "Lan hồ điệp trắng dáng thác đổ", images: ["lanhodiep/1796814147231_1898307300997646355_1898307300997646355_793c69bbead53bb1fcb92e7bc38b215a.jpg"] },
+      { title: "Lan hồ điệp trắng phối cành trang trí", images: ["lanhodiep/1796814147248_1898307300997646355_1898307300997646355_59fc63e2b326a417bd93dd520dd6724e.jpg"] },
+      { title: "Lan hồ điệp trắng phối chuỗi xanh", images: ["lanhodiep/1796814147262_1898307300997646355_1898307300997646355_0c413b651dbf319fa60d0af875c582a7.jpg"] }
     ]
   },
   {

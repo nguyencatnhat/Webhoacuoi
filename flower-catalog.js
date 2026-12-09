@@ -6,23 +6,23 @@ const flowerCatalog = [
     description: "Các mẫu bó hoa cưới với hoa Calla Lily làm hoa chính.",
     styles: [
       { title: "Calla Lily trắng thanh thoát", images: ["1796378080348_1898307300997646355_1898307300997646355_0051c3a1f7ffe006d59fbf9f89f9b452.jpg"] },
-      { title: "Calla Lily trắng dáng bó tròn", images: ["1796378095652_1898307300997646355_1898307300997646355_28706ac725ebfaa6584c8a802202e4be.jpg"] },
-      { title: "Calla Lily đỏ tía phối sắc trầm", images: ["1796378121507_1898307300997646355_1898307300997646355_6c4d18f86081ce3a8795c6fec110bb38.jpg"] },
-      { title: "Calla Lily hồng phấn", images: ["1796378482318_1898307300997646355_1898307300997646355_fabcfd87bd207505ea1534330c14021b.jpg"] },
+      { title: "Calla Lily trắng mix tulip", images: ["1796378095652_1898307300997646355_1898307300997646355_28706ac725ebfaa6584c8a802202e4be.jpg"] },
+      { title: "Calla Lily đỏ mix hồng môn đỏ rượu", images: ["1796378121507_1898307300997646355_1898307300997646355_6c4d18f86081ce3a8795c6fec110bb38.jpg"] },
+      { title: "Calla Lily hồng phấn mix cát tường xoăn hồng", images: ["1796378482318_1898307300997646355_1898307300997646355_fabcfd87bd207505ea1534330c14021b.jpg"] },
       { title: "Calla Lily tím trầm", images: ["1796379054593_1898307300997646355_1898307300997646355_77dad3ae9cb4eb1a11d8bce48dbddce9.jpg"] },
       { title: "Calla Lily trắng dáng tròn", images: ["1796379323814_1898307300997646355_1898307300997646355_ba27faedfc6cbc41b75cd99c3e5de88e.jpg"] },
-      { title: "Calla Lily trắng dáng rủ", images: ["1796379890892_1898307300997646355_1898307300997646355_87af13fe668c086a33d40a3d2adae3c7.jpg"] },
-      { title: "Calla Lily trắng phối lá xanh", images: ["1796379890959_1898307300997646355_1898307300997646355_b2f0f110e47ff35f1e40ce4a16a68661.jpg"] },
+      { title: "Calla Lily trắng mix hoa sao trắng", images: ["1796379890892_1898307300997646355_1898307300997646355_87af13fe668c086a33d40a3d2adae3c7.jpg"] },
+      { title: "Calla Lily trắng mix tiểu lan hồ điệp", images: ["1796379890959_1898307300997646355_1898307300997646355_b2f0f110e47ff35f1e40ce4a16a68661.jpg"] },
       { title: "Calla Lily hồng phối hoa phụ và cỏ lau", images: ["1796379890966_1898307300997646355_1898307300997646355_48b4817394fab529a321e193372c50db.jpg"] },
       { title: "Calla Lily đỏ dáng tự nhiên", images: ["1796379891005_1898307300997646355_1898307300997646355_d8a781b2e4fd183735eff7e9e6288957.jpg"] },
-      { title: "Calla Lily trắng dáng bó dài", images: ["1796380608887_1898307300997646355_1898307300997646355_684daf672b8bcb6aeaefa3f5a389714e.jpg"] },
-      { title: "Calla Lily hồng bó cầm tay", images: ["calla%20lily/1796814001989_1898307300997646355_1898307300997646355_4d35a817bd9125cd82b191922f531375.jpg"] },
-      { title: "Calla Lily hồng phối hoa phụ", images: ["calla%20lily/1796814002011_1898307300997646355_1898307300997646355_f5f2fc78ea41518e15f51c597ccafcd9.jpg"] },
-      { title: "Calla Lily tím dáng bó", images: ["calla%20lily/1796814002030_1898307300997646355_1898307300997646355_f5377ae66751637d6e0d4359ed6b97f7.jpg"] },
+      { title: "Calla Lily trắng dáng thác đổ", images: ["1796380608887_1898307300997646355_1898307300997646355_684daf672b8bcb6aeaefa3f5a389714e.jpg"] },
+      { title: "Calla Lily hồng", images: ["calla%20lily/1796814001989_1898307300997646355_1898307300997646355_4d35a817bd9125cd82b191922f531375.jpg"] },
+      { title: "Calla Lily đỏ mix phăng và lan renred", images: ["calla%20lily/1796814002011_1898307300997646355_1898307300997646355_f5f2fc78ea41518e15f51c597ccafcd9.jpg"] },
+      { title: "Calla Lily đỏ tía dáng tròn", images: ["calla%20lily/1796814002030_1898307300997646355_1898307300997646355_f5377ae66751637d6e0d4359ed6b97f7.jpg"] },
       { title: "Calla Lily đỏ tía dáng thác đổ", images: ["calla%20lily/1796814002044_1898307300997646355_1898307300997646355_608fdc1907d559c4ccc5c66739f587fe.jpg"] },
-      { title: "Calla Lily đỏ dáng bó", images: ["calla%20lily/1796814002057_1898307300997646355_1898307300997646355_b22d34fc52d7b9ff25379ac46f1a22ee.jpg"] },
-      { title: "Calla Lily tím trầm phối ngọc", images: ["hoadialang/1796813963813_1898307300997646355_1898307300997646355_5eab656be7cd03388b84dd63c8c04a9d.jpg"] },
-      { title: "Calla Lily tím dáng thác đổ", images: ["hoadialang/1796813963828_1898307300997646355_1898307300997646355_2bf34d1427929c90b3a9fcd0841312c0.jpg"] }
+      { title: "Calla Lily đỏ tươi", images: ["calla%20lily/1796814002057_1898307300997646355_1898307300997646355_b22d34fc52d7b9ff25379ac46f1a22ee.jpg"] },
+      { title: "Calla Lily đỏ rượu mix địa lan hồng và lan vũ nữ", images: ["hoadialang/1796813963813_1898307300997646355_1898307300997646355_5eab656be7cd03388b84dd63c8c04a9d.jpg"] },
+      { title: "Calla Lily đỏ rượu mix địa lan hồng", images: ["hoadialang/1796813963828_1898307300997646355_1898307300997646355_2bf34d1427929c90b3a9fcd0841312c0.jpg"] }
     ]
   },
   {
@@ -92,7 +92,7 @@ const flowerCatalog = [
       { title: "Lan hồ điệp trắng phối hồng môn", images: ["lanhodiep/1796814147205_1898307300997646355_1898307300997646355_a6afe5a337afb25da9d36099d886b0ea.jpg"] },
       { title: "Lan hồ điệp trắng dáng thác đổ", images: ["lanhodiep/1796814147231_1898307300997646355_1898307300997646355_793c69bbead53bb1fcb92e7bc38b215a.jpg"] },
       { title: "Lan hồ điệp trắng phối cành trang trí", images: ["lanhodiep/1796814147248_1898307300997646355_1898307300997646355_59fc63e2b326a417bd93dd520dd6724e.jpg"] },
-      { title: "Lan hồ điệp trắng phối chuỗi xanh", images: ["lanhodiep/1796814147262_1898307300997646355_1898307300997646355_0c413b651dbf319fa60d0af875c582a7.jpg"] }
+      { title: "Lan hồ điệp trắng phối dền rũ xanh", images: ["lanhodiep/1796814147262_1898307300997646355_1898307300997646355_0c413b651dbf319fa60d0af875c582a7.jpg"] }
     ]
   },
   {
@@ -102,12 +102,12 @@ const flowerCatalog = [
     description: "Các mẫu hoa cưới với địa lan làm điểm nhấn.",
     styles: [
       { title: "Địa lan đỏ dáng thác đổ", images: ["hoadialang/1796813963766_1898307300997646355_1898307300997646355_7004c2686147f581a50d40018627d5a8.jpg"] },
-      { title: "Địa lan đỏ trầm phối hoa phụ", images: ["hoadialang/1796813963795_1898307300997646355_1898307300997646355_5209be5e40eb661be136a4c1340fe896.jpg"] },
-      { title: "Địa lan hồng thanh lịch", images: ["hoadialang/1796813963842_1898307300997646355_1898307300997646355_d16d08834446a64de752d50500a7c341.jpg"] },
-      { title: "Địa lan trắng phối sắc hồng", images: ["hoadialang/1796813963852_1898307300997646355_1898307300997646355_1c6f42e982f463d6b1ee6045e4e35e9b.jpg"] },
-      { title: "Địa lan hồng phối cành trang trí", images: ["hoadialang/1796813963860_1898307300997646355_1898307300997646355_ed2a8d522fca5d040356e3e93e9e10bf.jpg"] },
+      { title: "Địa lan đỏ trầm mix dền rũ", images: ["hoadialang/1796813963795_1898307300997646355_1898307300997646355_5209be5e40eb661be136a4c1340fe896.jpg"] },
+      { title: "Địa lan trắng thanh lịch", images: ["hoadialang/1796813963842_1898307300997646355_1898307300997646355_d16d08834446a64de752d50500a7c341.jpg"] },
+      { title: "Địa lan hồng đậm", images: ["hoadialang/1796813963852_1898307300997646355_1898307300997646355_1c6f42e982f463d6b1ee6045e4e35e9b.jpg"] },
+      { title: "Địa lan hồng mix Calla Lily đen và lan vũ nữ", images: ["hoadialang/1796813963860_1898307300997646355_1898307300997646355_ed2a8d522fca5d040356e3e93e9e10bf.jpg"] },
       { title: "Địa lan tím trầm phối ngọc", images: ["hoadialang/1796813963813_1898307300997646355_1898307300997646355_5eab656be7cd03388b84dd63c8c04a9d.jpg"] },
-      { title: "Địa lan tím dáng thác đổ", images: ["hoadialang/1796813963828_1898307300997646355_1898307300997646355_2bf34d1427929c90b3a9fcd0841312c0.jpg"] }
+      { title: "Địa lan hồng mix Calla Lily đen", images: ["hoadialang/1796813963828_1898307300997646355_1898307300997646355_2bf34d1427929c90b3a9fcd0841312c0.jpg"] }
     ]
   },
   {
@@ -127,13 +127,13 @@ const flowerCatalog = [
     styles: [
       { title: "Đồng tiền đỏ phối Hồng môn", images: ["1796379890874_1898307300997646355_1898307300997646355_31c314b04a90cfec51ca7ce2c0a08a92.jpg"] },
       { title: "Đồng tiền trắng phối cúc tana", images: ["hoadongtien/1796815672230_1898307300997646355_1898307300997646355_9b78f4745aec672ac762068c46719db0.jpg"] },
-      { title: "Đồng tiền trắng dáng bó", images: ["hoadongtien/1796815672254_1898307300997646355_1898307300997646355_86f48ac305595d7f93ed7acdad3b0346.jpg"] },
+      { title: "Đồng tiền trắng", images: ["hoadongtien/1796815672254_1898307300997646355_1898307300997646355_86f48ac305595d7f93ed7acdad3b0346.jpg"] },
       { title: "Đồng tiền trắng thanh lịch", images: ["hoadongtien/1796815672272_1898307300997646355_1898307300997646355_a76ea646223778e8fdba3f329c8df302.jpg"] },
       { title: "Đồng tiền trắng cánh tua", images: ["hoadongtien/1796815672285_1898307300997646355_1898307300997646355_e7b9ab7d199b44f50c047735dd35f68d.jpg"] },
       { title: "Đồng tiền hồng phấn cánh tua", images: ["hoadongtien/1796815672297_1898307300997646355_1898307300997646355_ac0a4c720b59f7148c78823f8604420a.jpg"] },
-      { title: "Đồng tiền hồng phối hoa đỏ trầm", images: ["hoadongtien/1796815672308_1898307300997646355_1898307300997646355_5037b91d30827e60f33f6e6a035ee0f0.jpg"] },
-      { title: "Đồng tiền hồng dáng bó", images: ["hoadongtien/1796815672317_1898307300997646355_1898307300997646355_853dab76fec8b701729b547e144ebf7e.jpg"] },
-      { title: "Đồng tiền trắng phối hoa đỏ trầm", images: ["hoadongtien/1796815672325_1898307300997646355_1898307300997646355_947f1cce8339fbf199a9ceb751fbfa75.jpg"] },
+      { title: "Đồng tiền hồng phấn", images: ["hoadongtien/1796815672308_1898307300997646355_1898307300997646355_5037b91d30827e60f33f6e6a035ee0f0.jpg"] },
+      { title: "Đồng tiền hồng", images: ["hoadongtien/1796815672317_1898307300997646355_1898307300997646355_853dab76fec8b701729b547e144ebf7e.jpg"] },
+      { title: "Đồng tiền trắng phối hoa cosmos", images: ["hoadongtien/1796815672325_1898307300997646355_1898307300997646355_947f1cce8339fbf199a9ceb751fbfa75.jpg"] },
       { title: "Đồng tiền vàng kem phối lá xanh", images: ["hoadongtien/1796815672332_1898307300997646355_1898307300997646355_47aea4fdca5a11152eb482c9aa512ea0.jpg"] }
     ]
   },
@@ -145,13 +145,14 @@ const flowerCatalog = [
     styles: [
       { title: "Tulip mix dạ lan hương dáng thác đổ", images: ["1796379323803_1898307300997646355_1898307300997646355_5f77cffe4b4f026df9c7f2c1f335769b.jpg"] },
       { title: "Bó tulip trắng thanh lịch", images: ["1796379890999_1898307300997646355_1898307300997646355_75eb2958f552345ea29e25ac4e11cb07.jpg"] },
-      { title: "Tulip trắng dáng bó cầm tay", images: ["tulip/1796815329843_1898307300997646355_1898307300997646355_2c1f3231947fc5c829cb4d5ef5899774.jpg"] },
-      { title: "Tulip trắng bó tròn", images: ["tulip/1796815329865_1898307300997646355_1898307300997646355_8903d261de20ffbb3853d93f0bfe7b7d.jpg"] },
-      { title: "Tulip hồng phối hoa phụ", images: ["tulip/1796815329883_1898307300997646355_1898307300997646355_8a544d38858c3d0796bcc5f88ba6bd02.jpg"] },
+      { title: "Tulip trắng dáng đứng", images: ["tulip/1796815329843_1898307300997646355_1898307300997646355_2c1f3231947fc5c829cb4d5ef5899774.jpg"] },
+      { title: "Tulip trắng", images: ["tulip/1796815329865_1898307300997646355_1898307300997646355_8903d261de20ffbb3853d93f0bfe7b7d.jpg"] },
+      { title: "Tulip nhuộm hồng đất", images: ["tulip/1796815329883_1898307300997646355_1898307300997646355_8a544d38858c3d0796bcc5f88ba6bd02.jpg"] },
       { title: "Tulip trắng dáng rủ", images: ["tulip/1796815329896_1898307300997646355_1898307300997646355_34ea2feb6c4c97df4d303d4eb754e85d.jpg"] },
-      { title: "Tulip hồng phấn dáng bó", images: ["tulip/1796815329907_1898307300997646355_1898307300997646355_b88b03aa7f6b770af563def5e5204a0c.jpg"] },
-      { title: "Tulip trắng phối Calla Lily", images: ["tulip/1796815329918_1898307300997646355_1898307300997646355_08fb5822152fd994c88acd690d03570c.jpg"] },
-      { title: "Tulip hồng phối Calla Lily", images: ["tulip/1796815329927_1898307300997646355_1898307300997646355_3536f211f42d737d5f74c1e18824eb85.jpg"] }
+      { title: "Tulip trắng", images: ["tulip/1796815329907_1898307300997646355_1898307300997646355_b88b03aa7f6b770af563def5e5204a0c.jpg"] },
+      { title: "Tulip hồng phấn dáng thác đổ", images: ["tulip/1796815329918_1898307300997646355_1898307300997646355_08fb5822152fd994c88acd690d03570c.jpg"] },
+      { title: "Tulip trắng phối Calla Lily", images: ["tulip/1796815329927_1898307300997646355_1898307300997646355_3536f211f42d737d5f74c1e18824eb85.jpg"] },
+      { title: "Tulip hồng phấn mix Calla Lily trắng", images: ["tulip/1796815329935_1898307300997646355_1898307300997646355_225280f568a2abfbdd803cc52ea279ec.jpg"] }
     ]
   },
   {
@@ -160,14 +161,13 @@ const flowerCatalog = [
     name: "Dạ lan hương",
     description: "Các mẫu bó hoa cưới với dạ lan hương làm điểm nhấn.",
     styles: [
-      { title: "Dạ lan hương tím dáng thác đổ", images: ["tulip/1796815329935_1898307300997646355_1898307300997646355_225280f568a2abfbdd803cc52ea279ec.jpg"] },
-      { title: "Dạ lan hương hồng dáng rủ", images: ["dalanhuong/1796815423863_1898307300997646355_1898307300997646355_934a06fa8e098ea6a886d97373508a20.jpg"] },
-      { title: "Dạ lan hương tím phối hoa phụ", images: ["dalanhuong/1796815423887_1898307300997646355_1898307300997646355_7fc30c1817eb2ffecf156c83220731e6.jpg"] },
-      { title: "Dạ lan hương trắng dáng bó", images: ["dalanhuong/1796815423903_1898307300997646355_1898307300997646355_06ba6117abf91f66845bcbbad814a317.jpg"] },
-      { title: "Dạ lan hương trắng phối hoa phụ", images: ["dalanhuong/1796815423915_1898307300997646355_1898307300997646355_17778b8705c6eb814d7ab5045e4eeba3.jpg"] },
+      { title: "Dạ lan hương xanh mix delphinium dáng rủ", images: ["dalanhuong/1796815423863_1898307300997646355_1898307300997646355_934a06fa8e098ea6a886d97373508a20.jpg"] },
+      { title: "Dạ lan hương tím", images: ["dalanhuong/1796815423887_1898307300997646355_1898307300997646355_7fc30c1817eb2ffecf156c83220731e6.jpg"] },
+      { title: "Dạ lan hương trắng dáng tròn", images: ["dalanhuong/1796815423903_1898307300997646355_1898307300997646355_06ba6117abf91f66845bcbbad814a317.jpg"] },
+      { title: "Dạ lan hương trắng dáng tròn", images: ["dalanhuong/1796815423915_1898307300997646355_1898307300997646355_17778b8705c6eb814d7ab5045e4eeba3.jpg"] },
       { title: "Dạ lan hương trắng dáng tròn", images: ["dalanhuong/1796815423928_1898307300997646355_1898307300997646355_f97b7c979382f218f145c84b065dee4a.jpg"] },
       { title: "Dạ lan hương trắng dáng thác đổ", images: ["dalanhuong/1796815503605_1898307300997646355_1898307300997646355_4b946560c2d83c831ef93d1638fe5635.jpg"] },
-      { title: "Dạ lan hương tím phối hoa đỏ trầm", images: ["dalanhuong/1796815503625_1898307300997646355_1898307300997646355_cdef8e3148142c84e4785e9ab7619d61.jpg"] }
+      { title: "Dạ lan hương tím phối hoa cosmos", images: ["dalanhuong/1796815503625_1898307300997646355_1898307300997646355_cdef8e3148142c84e4785e9ab7619d61.jpg"] }
     ]
   },
   {

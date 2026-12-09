@@ -122,9 +122,18 @@ const flowerCatalog = [
     key: "gerbera",
     id: "gerbera-section",
     name: "Hoa đồng tiền",
-    description: "Mẫu đỏ rực rỡ với hoa đồng tiền làm điểm nhấn.",
+    description: "Các mẫu bó hoa cưới với hoa đồng tiền làm hoa chính.",
     styles: [
-      { title: "Đồng tiền đỏ nổi bật", images: ["1796379890874_1898307300997646355_1898307300997646355_31c314b04a90cfec51ca7ce2c0a08a92.jpg"] }
+      { title: "Đồng tiền đỏ nổi bật", images: ["1796379890874_1898307300997646355_1898307300997646355_31c314b04a90cfec51ca7ce2c0a08a92.jpg"] },
+      { title: "Đồng tiền trắng phối cúc tana", images: ["hoadongtien/1796815672230_1898307300997646355_1898307300997646355_9b78f4745aec672ac762068c46719db0.jpg"] },
+      { title: "Đồng tiền trắng dáng bó", images: ["hoadongtien/1796815672254_1898307300997646355_1898307300997646355_86f48ac305595d7f93ed7acdad3b0346.jpg"] },
+      { title: "Đồng tiền trắng thanh lịch", images: ["hoadongtien/1796815672272_1898307300997646355_1898307300997646355_a76ea646223778e8fdba3f329c8df302.jpg"] },
+      { title: "Đồng tiền trắng cánh tua", images: ["hoadongtien/1796815672285_1898307300997646355_1898307300997646355_e7b9ab7d199b44f50c047735dd35f68d.jpg"] },
+      { title: "Đồng tiền hồng phấn cánh tua", images: ["hoadongtien/1796815672297_1898307300997646355_1898307300997646355_ac0a4c720b59f7148c78823f8604420a.jpg"] },
+      { title: "Đồng tiền hồng phối hoa đỏ trầm", images: ["hoadongtien/1796815672308_1898307300997646355_1898307300997646355_5037b91d30827e60f33f6e6a035ee0f0.jpg"] },
+      { title: "Đồng tiền hồng dáng bó", images: ["hoadongtien/1796815672317_1898307300997646355_1898307300997646355_853dab76fec8b701729b547e144ebf7e.jpg"] },
+      { title: "Đồng tiền trắng phối hoa đỏ trầm", images: ["hoadongtien/1796815672325_1898307300997646355_1898307300997646355_947f1cce8339fbf199a9ceb751fbfa75.jpg"] },
+      { title: "Đồng tiền vàng kem phối lá xanh", images: ["hoadongtien/1796815672332_1898307300997646355_1898307300997646355_47aea4fdca5a11152eb482c9aa512ea0.jpg"] }
     ]
   },
   {

@@ -122,12 +122,16 @@ const flowerCatalog = [
     name: "Bó hoa phối",
     description: "Những thiết kế kết hợp nhiều loài hoa hài hòa về màu sắc và dáng hoa.",
     styles: [
-      { title: "Hoa hồng phấn phối Calla Lily trắng", images: ["1796379890951_1898307300997646355_1898307300997646355_bc56578f10700c369e874eda75a2de2a.jpg"] }
+      { title: "Hoa hồng phấn phối Calla Lily trắng", images: ["1796379890951_1898307300997646355_1898307300997646355_bc56578f10700c369e874eda75a2de2a.jpg"] },
+      { title: "Calla Lily tím phối lan trắng", images: ["hoaphoi/1796813597598_1898307300997646355_1898307300997646355_6773bf319236c3ff0ce591c2e5c3982d.jpg"] },
+      { title: "Bó hoa phối tông đỏ trầm", images: ["hoaphoi/1796813597623_1898307300997646355_1898307300997646355_ac36ff64411916d328d8a2eeb0c7a95c.jpg"] },
+      { title: "Bó hoa phối đỏ và tím", images: ["hoaphoi/1796813597641_1898307300997646355_1898307300997646355_f5ae942477db10246654384a7711a7a0.jpg"] },
+      { title: "Calla Lily hồng phối sắc đỏ", images: ["hoaphoi/1796813597655_1898307300997646355_1898307300997646355_0d0bb70b90491e443d6526f28dc81cb8.jpg"] }
     ]
   }
 ];
 
-const catalogImagePath = (filename) => `images/${filename}`;
+const catalogImagePath = (filename) => filename.includes("/") ? filename : `images/${filename}`;
 
 function renderFlowerNavigation() {
   const isShopPage = Boolean(document.querySelector(".shop-page"));

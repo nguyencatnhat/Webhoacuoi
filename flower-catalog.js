@@ -134,15 +134,31 @@ const flowerCatalog = [
     description: "Các mẫu hoa tulip, phối cùng dạ lan hương và hoa phụ.",
     styles: [
       { title: "Tulip mix dạ lan hương dáng thác đổ", images: ["1796379323803_1898307300997646355_1898307300997646355_5f77cffe4b4f026df9c7f2c1f335769b.jpg"] },
-      { title: "Bó tulip trắng thanh lịch", images: ["1796379890999_1898307300997646355_1898307300997646355_75eb2958f552345ea29e25ac4e11cb07.jpg"] }
+      { title: "Bó tulip trắng thanh lịch", images: ["1796379890999_1898307300997646355_1898307300997646355_75eb2958f552345ea29e25ac4e11cb07.jpg"] },
+      { title: "Tulip trắng dáng bó cầm tay", images: ["tulip/1796815329843_1898307300997646355_1898307300997646355_2c1f3231947fc5c829cb4d5ef5899774.jpg"] },
+      { title: "Tulip trắng bó tròn", images: ["tulip/1796815329865_1898307300997646355_1898307300997646355_8903d261de20ffbb3853d93f0bfe7b7d.jpg"] },
+      { title: "Tulip hồng phối hoa phụ", images: ["tulip/1796815329883_1898307300997646355_1898307300997646355_8a544d38858c3d0796bcc5f88ba6bd02.jpg"] },
+      { title: "Tulip trắng dáng rủ", images: ["tulip/1796815329896_1898307300997646355_1898307300997646355_34ea2feb6c4c97df4d303d4eb754e85d.jpg"] },
+      { title: "Tulip hồng phấn dáng bó", images: ["tulip/1796815329907_1898307300997646355_1898307300997646355_b88b03aa7f6b770af563def5e5204a0c.jpg"] },
+      { title: "Tulip trắng phối Calla Lily", images: ["tulip/1796815329918_1898307300997646355_1898307300997646355_08fb5822152fd994c88acd690d03570c.jpg"] },
+      { title: "Tulip hồng phối Calla Lily", images: ["tulip/1796815329927_1898307300997646355_1898307300997646355_3536f211f42d737d5f74c1e18824eb85.jpg"] }
     ]
   },
   {
     key: "hyacinth",
     id: "hyacinth-section",
     name: "Dạ lan hương",
-    description: "Ảnh mẫu dạ lan hương sẽ được bổ sung sau.",
-    styles: []
+    description: "Các mẫu bó hoa cưới với dạ lan hương làm điểm nhấn.",
+    styles: [
+      { title: "Dạ lan hương tím dáng thác đổ", images: ["tulip/1796815329935_1898307300997646355_1898307300997646355_225280f568a2abfbdd803cc52ea279ec.jpg"] },
+      { title: "Dạ lan hương hồng dáng rủ", images: ["dalanhuong/1796815423863_1898307300997646355_1898307300997646355_934a06fa8e098ea6a886d97373508a20.jpg"] },
+      { title: "Dạ lan hương tím phối hoa phụ", images: ["dalanhuong/1796815423887_1898307300997646355_1898307300997646355_7fc30c1817eb2ffecf156c83220731e6.jpg"] },
+      { title: "Dạ lan hương trắng dáng bó", images: ["dalanhuong/1796815423903_1898307300997646355_1898307300997646355_06ba6117abf91f66845bcbbad814a317.jpg"] },
+      { title: "Dạ lan hương trắng phối hoa phụ", images: ["dalanhuong/1796815423915_1898307300997646355_1898307300997646355_17778b8705c6eb814d7ab5045e4eeba3.jpg"] },
+      { title: "Dạ lan hương trắng dáng tròn", images: ["dalanhuong/1796815423928_1898307300997646355_1898307300997646355_f97b7c979382f218f145c84b065dee4a.jpg"] },
+      { title: "Dạ lan hương trắng dáng thác đổ", images: ["dalanhuong/1796815503605_1898307300997646355_1898307300997646355_4b946560c2d83c831ef93d1638fe5635.jpg"] },
+      { title: "Dạ lan hương tím phối hoa đỏ trầm", images: ["dalanhuong/1796815503625_1898307300997646355_1898307300997646355_cdef8e3148142c84e4785e9ab7619d61.jpg"] }
+    ]
   },
   {
     key: "mixed",

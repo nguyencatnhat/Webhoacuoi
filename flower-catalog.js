@@ -74,6 +74,7 @@ const flowerCatalog = [
     name: "Hồng môn",
     description: "Hồng môn làm hoa chính, phối sắc trắng, bạc hoặc hồng.",
     styles: [
+      { title: "Hồng môn đỏ phối hoa đồng tiền", images: ["1796379890874_1898307300997646355_1898307300997646355_31c314b04a90cfec51ca7ce2c0a08a92.jpg"] },
       { title: "Hồng môn ánh bạc", images: ["1796379890906_1898307300997646355_1898307300997646355_e2b0aabdf8b2c1915d4fed75fd8fafdc.jpg"] },
       { title: "Hồng môn hồng dịu", images: ["1796379890926_1898307300997646355_1898307300997646355_af310c48c5f9b194054edb068169c544.jpg"] },
       { title: "Hồng môn trắng", images: ["1796379890848_1898307300997646355_1898307300997646355_90196d905102e250dc25c9dbba7f9540.jpg"] }
@@ -124,7 +125,7 @@ const flowerCatalog = [
     name: "Hoa đồng tiền",
     description: "Các mẫu bó hoa cưới với hoa đồng tiền làm hoa chính.",
     styles: [
-      { title: "Đồng tiền đỏ nổi bật", images: ["1796379890874_1898307300997646355_1898307300997646355_31c314b04a90cfec51ca7ce2c0a08a92.jpg"] },
+      { title: "Đồng tiền đỏ phối Hồng môn", images: ["1796379890874_1898307300997646355_1898307300997646355_31c314b04a90cfec51ca7ce2c0a08a92.jpg"] },
       { title: "Đồng tiền trắng phối cúc tana", images: ["hoadongtien/1796815672230_1898307300997646355_1898307300997646355_9b78f4745aec672ac762068c46719db0.jpg"] },
       { title: "Đồng tiền trắng dáng bó", images: ["hoadongtien/1796815672254_1898307300997646355_1898307300997646355_86f48ac305595d7f93ed7acdad3b0346.jpg"] },
       { title: "Đồng tiền trắng thanh lịch", images: ["hoadongtien/1796815672272_1898307300997646355_1898307300997646355_a76ea646223778e8fdba3f329c8df302.jpg"] },

@@ -10,6 +10,7 @@ const flowerCatalog = [
       { title: "Calla Lily đỏ tía phối sắc trầm", images: ["1796378121507_1898307300997646355_1898307300997646355_6c4d18f86081ce3a8795c6fec110bb38.jpg"] },
       { title: "Calla Lily hồng phấn", images: ["1796378482318_1898307300997646355_1898307300997646355_fabcfd87bd207505ea1534330c14021b.jpg"] },
       { title: "Calla Lily tím trầm", images: ["1796379054593_1898307300997646355_1898307300997646355_77dad3ae9cb4eb1a11d8bce48dbddce9.jpg"] },
+      { title: "Calla Lily trắng dáng tròn", images: ["1796379323814_1898307300997646355_1898307300997646355_ba27faedfc6cbc41b75cd99c3e5de88e.jpg"] },
       { title: "Calla Lily trắng dáng rủ", images: ["1796379890892_1898307300997646355_1898307300997646355_87af13fe668c086a33d40a3d2adae3c7.jpg"] },
       { title: "Calla Lily trắng phối lá xanh", images: ["1796379890959_1898307300997646355_1898307300997646355_b2f0f110e47ff35f1e40ce4a16a68661.jpg"] },
       { title: "Calla Lily hồng phối hoa phụ và cỏ lau", images: ["1796379890966_1898307300997646355_1898307300997646355_48b4817394fab529a321e193372c50db.jpg"] },
@@ -19,7 +20,9 @@ const flowerCatalog = [
       { title: "Calla Lily hồng phối hoa phụ", images: ["calla%20lily/1796814002011_1898307300997646355_1898307300997646355_f5f2fc78ea41518e15f51c597ccafcd9.jpg"] },
       { title: "Calla Lily tím dáng bó", images: ["calla%20lily/1796814002030_1898307300997646355_1898307300997646355_f5377ae66751637d6e0d4359ed6b97f7.jpg"] },
       { title: "Calla Lily đỏ tía dáng thác đổ", images: ["calla%20lily/1796814002044_1898307300997646355_1898307300997646355_608fdc1907d559c4ccc5c66739f587fe.jpg"] },
-      { title: "Calla Lily đỏ dáng bó", images: ["calla%20lily/1796814002057_1898307300997646355_1898307300997646355_b22d34fc52d7b9ff25379ac46f1a22ee.jpg"] }
+      { title: "Calla Lily đỏ dáng bó", images: ["calla%20lily/1796814002057_1898307300997646355_1898307300997646355_b22d34fc52d7b9ff25379ac46f1a22ee.jpg"] },
+      { title: "Calla Lily tím trầm phối ngọc", images: ["hoadialang/1796813963813_1898307300997646355_1898307300997646355_5eab656be7cd03388b84dd63c8c04a9d.jpg"] },
+      { title: "Calla Lily tím dáng thác đổ", images: ["hoadialang/1796813963828_1898307300997646355_1898307300997646355_2bf34d1427929c90b3a9fcd0841312c0.jpg"] }
     ]
   },
   {

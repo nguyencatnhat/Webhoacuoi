@@ -2,44 +2,31 @@ const flowerCatalog = [
   {
     key: "calla",
     id: "calla-lily-section",
-    name: "Hoa rum",
-    description: "Các mẫu lấy hoa rum làm hoa chính, từ dáng tối giản đến dáng rủ.",
+    name: "Calla Lily",
+    description: "Các mẫu bó hoa cưới với hoa Calla Lily làm hoa chính.",
     styles: [
-      { title: "Rum trắng thanh thoát", images: ["1796378080348_1898307300997646355_1898307300997646355_0051c3a1f7ffe006d59fbf9f89f9b452.jpg"] },
-      { title: "Rum trắng dáng bó tròn", images: ["1796378095652_1898307300997646355_1898307300997646355_28706ac725ebfaa6584c8a802202e4be.jpg"] },
-      { title: "Rum đỏ tía phối sắc trầm", images: ["1796378121507_1898307300997646355_1898307300997646355_6c4d18f86081ce3a8795c6fec110bb38.jpg"] },
-      { title: "Rum hồng phấn", images: ["1796378482318_1898307300997646355_1898307300997646355_fabcfd87bd207505ea1534330c14021b.jpg"] },
-      { title: "Rum tím trầm", images: ["1796379054593_1898307300997646355_1898307300997646355_77dad3ae9cb4eb1a11d8bce48dbddce9.jpg"] },
-      { title: "Rum trắng phối hoa rủ", images: ["1796379323803_1898307300997646355_1898307300997646355_5f77cffe4b4f026df9c7f2c1f335769b.jpg"] },
-      { title: "Rum trắng dáng tròn", images: ["1796379323814_1898307300997646355_1898307300997646355_ba27faedfc6cbc41b75cd99c3e5de88e.jpg"] },
-      { title: "Rum trắng cầm tay", images: ["1796379890848_1898307300997646355_1898307300997646355_90196d905102e250dc25c9dbba7f9540.jpg"] },
-      { title: "Rum trắng dáng rủ", images: ["1796379890892_1898307300997646355_1898307300997646355_87af13fe668c086a33d40a3d2adae3c7.jpg"] },
-      { title: "Rum trắng phối lá xanh", images: ["1796379890959_1898307300997646355_1898307300997646355_b2f0f110e47ff35f1e40ce4a16a68661.jpg"] },
-      { title: "Rum hồng phối hoa phụ và cỏ lau", images: ["1796379890966_1898307300997646355_1898307300997646355_48b4817394fab529a321e193372c50db.jpg"] },
-      { title: "Rum đỏ dáng tự nhiên", images: ["1796379891005_1898307300997646355_1898307300997646355_d8a781b2e4fd183735eff7e9e6288957.jpg"] },
-      { title: "Rum đỏ dáng bó dài", images: ["1796379890986_1898307300997646355_1898307300997646355_c5b35d112ab6bcb67724f8bc683d1718.jpg"] },
-      { title: "Rum trắng dáng bó dài", images: ["1796380608887_1898307300997646355_1898307300997646355_684daf672b8bcb6aeaefa3f5a389714e.jpg"] },
-      { title: "Rum hồng cho ngày cưới", images: ["tiktok-calla-prewedding.avif"] },
-      { title: "Rum trắng tối giản", images: ["tiktok-calla-white.avif"] }
+      { title: "Calla Lily trắng thanh thoát", images: ["1796378080348_1898307300997646355_1898307300997646355_0051c3a1f7ffe006d59fbf9f89f9b452.jpg"] },
+      { title: "Calla Lily trắng dáng bó tròn", images: ["1796378095652_1898307300997646355_1898307300997646355_28706ac725ebfaa6584c8a802202e4be.jpg"] },
+      { title: "Calla Lily đỏ tía phối sắc trầm", images: ["1796378121507_1898307300997646355_1898307300997646355_6c4d18f86081ce3a8795c6fec110bb38.jpg"] },
+      { title: "Calla Lily hồng phấn", images: ["1796378482318_1898307300997646355_1898307300997646355_fabcfd87bd207505ea1534330c14021b.jpg"] },
+      { title: "Calla Lily tím trầm", images: ["1796379054593_1898307300997646355_1898307300997646355_77dad3ae9cb4eb1a11d8bce48dbddce9.jpg"] },
+      { title: "Calla Lily trắng dáng tròn", images: ["1796379323814_1898307300997646355_1898307300997646355_ba27faedfc6cbc41b75cd99c3e5de88e.jpg"] },
+      { title: "Calla Lily trắng dáng rủ", images: ["1796379890892_1898307300997646355_1898307300997646355_87af13fe668c086a33d40a3d2adae3c7.jpg"] },
+      { title: "Calla Lily trắng phối lá xanh", images: ["1796379890959_1898307300997646355_1898307300997646355_b2f0f110e47ff35f1e40ce4a16a68661.jpg"] },
+      { title: "Calla Lily hồng phối hoa phụ và cỏ lau", images: ["1796379890966_1898307300997646355_1898307300997646355_48b4817394fab529a321e193372c50db.jpg"] },
+      { title: "Calla Lily đỏ dáng tự nhiên", images: ["1796379891005_1898307300997646355_1898307300997646355_d8a781b2e4fd183735eff7e9e6288957.jpg"] },
+      { title: "Calla Lily trắng dáng bó dài", images: ["1796380608887_1898307300997646355_1898307300997646355_684daf672b8bcb6aeaefa3f5a389714e.jpg"] }
     ]
   },
   {
     key: "protea",
     id: "king-protea-section",
-    name: "King Protea",
-    description: "Bó hoa cưới lấy King Protea làm điểm nhấn.",
+    name: "Thảo đường hoàng đế",
+    description: "Bó hoa cưới lấy thảo đường hoàng đế làm điểm nhấn.",
     styles: [
-      { title: "King Protea đỏ nổi bật", images: ["1796379213275_1898307300997646355_1898307300997646355_c0e7930b5112f4ce5a3e191c221667c5.jpg"] },
-      { title: "Protea hồng dáng rủ", images: ["hoa-cuoi-06.jpg"] },
-      { title: "Protea hồng dáng tròn", images: ["hoa-cuoi-07.jpg"] },
-      { title: "Protea hồng điểm nhấn", images: ["hoa-cuoi-08.jpg"] },
-      { title: "Protea hồng phối hoa trắng", images: ["hoa-cuoi-09.jpg"] },
-      { title: "Protea hồng phối sắc đỏ", images: ["hoa-cuoi-10.jpg"] },
-      { title: "Protea hồng phối lá xanh", images: ["hoa-cuoi-11.jpg"] },
-      { title: "Protea đỏ phối lá xanh", images: ["hoa-cuoi-12.jpg"] },
-      { title: "Protea hồng phối sắc trầm", images: ["hoa-cuoi-13.jpg"] },
-      { title: "Protea hồng phối ngọc trai", images: ["hoa-cuoi-14.jpg"] },
-      { title: "Protea dáng tự nhiên", images: ["hoa-cuoi-15.jpg"] }
+      { title: "Thảo đường hoàng đế đỏ nổi bật", images: ["1796379213275_1898307300997646355_1898307300997646355_c0e7930b5112f4ce5a3e191c221667c5.jpg"] },
+      { title: "Thảo đường hoàng đế hồng dáng rủ", images: ["hoa-cuoi-06.jpg"] },
+      { title: "Thảo đường hoàng đế đỏ phối lá xanh", images: ["hoa-cuoi-12.jpg"] }
     ]
   },
   {
@@ -68,18 +55,19 @@ const flowerCatalog = [
     name: "Hoa hồng",
     description: "Bó hoa cưới lấy hoa hồng làm điểm nhấn.",
     styles: [
-      { title: "Hoa hồng phấn phối rum trắng", images: ["1796379890951_1898307300997646355_1898307300997646355_bc56578f10700c369e874eda75a2de2a.jpg"] },
-      { title: "Hoa hồng cam cầm tay", images: ["1796380135960_1898307300997646355_1898307300997646355_d4b58952288e0385f6f26da9ffed60b5.jpg"] }
+      { title: "Hoa hồng cam cầm tay", images: ["1796380135960_1898307300997646355_1898307300997646355_d4b58952288e0385f6f26da9ffed60b5.jpg"] },
+      { title: "Hoa hồng đỏ mix hồng môn", images: ["1796379890986_1898307300997646355_1898307300997646355_c5b35d112ab6bcb67724f8bc683d1718.jpg"] }
     ]
   },
   {
     key: "anthurium",
     id: "anthurium-section",
     name: "Hồng môn",
-    description: "Hồng môn làm hoa chính, phối sắc trắng bạc hoặc hồng.",
+    description: "Hồng môn làm hoa chính, phối sắc trắng, bạc hoặc hồng.",
     styles: [
       { title: "Hồng môn ánh bạc", images: ["1796379890906_1898307300997646355_1898307300997646355_e2b0aabdf8b2c1915d4fed75fd8fafdc.jpg"] },
-      { title: "Hồng môn hồng dịu", images: ["1796379890926_1898307300997646355_1898307300997646355_af310c48c5f9b194054edb068169c544.jpg"] }
+      { title: "Hồng môn hồng dịu", images: ["1796379890926_1898307300997646355_1898307300997646355_af310c48c5f9b194054edb068169c544.jpg"] },
+      { title: "Hồng môn trắng", images: ["1796379890848_1898307300997646355_1898307300997646355_90196d905102e250dc25c9dbba7f9540.jpg"] }
     ]
   },
   {
@@ -99,7 +87,6 @@ const flowerCatalog = [
     name: "Hoa mao lương",
     description: "Mao lương trắng xếp lớp, tạo dáng bó tròn mềm mại.",
     styles: [
-      { title: "Mao lương trắng thanh lịch", images: ["1796379890999_1898307300997646355_1898307300997646355_75eb2958f552345ea29e25ac4e11cb07.jpg"] },
       { title: "Mao lương trắng dáng tròn", images: ["1796380608905_1898307300997646355_1898307300997646355_fc2eada88f8be2b9d432dae00e5c6c4d.jpg"] }
     ]
   },
@@ -113,14 +100,29 @@ const flowerCatalog = [
     ]
   },
   {
+    key: "tulip",
+    id: "tulip-section",
+    name: "Hoa Tulip",
+    description: "Các mẫu hoa tulip, phối cùng dạ lan hương và hoa phụ.",
+    styles: [
+      { title: "Tulip mix dạ lan hương dáng thác đổ", images: ["1796379323803_1898307300997646355_1898307300997646355_5f77cffe4b4f026df9c7f2c1f335769b.jpg"] },
+      { title: "Bó tulip trắng thanh lịch", images: ["1796379890999_1898307300997646355_1898307300997646355_75eb2958f552345ea29e25ac4e11cb07.jpg"] }
+    ]
+  },
+  {
+    key: "hyacinth",
+    id: "hyacinth-section",
+    name: "Dạ lan hương",
+    description: "Ảnh mẫu dạ lan hương sẽ được bổ sung sau.",
+    styles: []
+  },
+  {
     key: "mixed",
     id: "mixed-flower-section",
     name: "Bó hoa phối",
     description: "Những thiết kế kết hợp nhiều loài hoa hài hòa về màu sắc và dáng hoa.",
     styles: [
-      { title: "Phối trắng thanh lịch", images: ["1796379890944_1898307300997646355_1898307300997646355_ecac44d83417099963ff4f6cafe9536d.jpg"] },
-      { title: "Bó phối trắng dáng rủ", images: ["1796379890972_1898307300997646355_1898307300997646355_f6c0b8ab9209e3e0878380e64e94b508.jpg"] },
-      { title: "Bó hoa phối tông hồng", images: ["hoa-cuoi-05.jpg"] }
+      { title: "Hoa hồng phấn phối Calla Lily trắng", images: ["1796379890951_1898307300997646355_1898307300997646355_bc56578f10700c369e874eda75a2de2a.jpg"] }
     ]
   }
 ];
@@ -157,40 +159,53 @@ function renderHomeFlowerCatalog() {
 
     const top = document.createElement("div");
     top.className = "home-flower-card-top";
-    top.innerHTML = `<span>${String(index + 1).padStart(2, "0")}</span><small>${flower.styles.length} MẪU</small>`;
+    const sampleCount = flower.styles.length ? `${flower.styles.length} MẪU` : "ẢNH SẮP CÓ";
+    top.innerHTML = `<span>${String(index + 1).padStart(2, "0")}</span><small>${sampleCount}</small>`;
 
-    const photoLink = document.createElement("a");
-    photoLink.className = "home-flower-photo lightbox-trigger";
-    photoLink.href = catalogImagePath(firstStyle.images[0]);
-    photoLink.dataset.lightboxTitle = `${flower.name} — ${firstStyle.title}`;
-    photoLink.setAttribute("aria-label", `Mở ảnh lớn: ${flower.name} — ${firstStyle.title}`);
-    const photo = document.createElement("img");
-    photo.src = catalogImagePath(firstStyle.images[0]);
-    photo.alt = `${flower.name} — ${firstStyle.title}`;
-    photo.loading = "lazy";
-    photo.decoding = "async";
-    photoLink.append(photo);
+    let photoLink;
+    if (firstStyle) {
+      photoLink = document.createElement("a");
+      photoLink.className = "home-flower-photo lightbox-trigger";
+      photoLink.href = catalogImagePath(firstStyle.images[0]);
+      photoLink.dataset.lightboxTitle = `${flower.name} — ${firstStyle.title}`;
+      photoLink.setAttribute("aria-label", `Mở ảnh lớn: ${flower.name} — ${firstStyle.title}`);
+      const photo = document.createElement("img");
+      photo.src = catalogImagePath(firstStyle.images[0]);
+      photo.alt = `${flower.name} — ${firstStyle.title}`;
+      photo.loading = "lazy";
+      photo.decoding = "async";
+      photoLink.append(photo);
+    }
 
     const title = document.createElement("h3");
     title.textContent = flower.name;
 
-    const styles = document.createElement("ul");
-    styles.className = "home-flower-styles";
-    flower.styles.slice(0, 3).forEach((sample) => {
-      const item = document.createElement("li");
-      item.textContent = sample.title;
-      styles.append(item);
-    });
-    if (flower.styles.length > 3) {
-      const more = document.createElement("li");
-      more.textContent = `+ ${flower.styles.length - 3} mẫu`;
-      styles.append(more);
+    let styles;
+    if (flower.styles.length) {
+      styles = document.createElement("ul");
+      styles.className = "home-flower-styles";
+      flower.styles.slice(0, 3).forEach((sample) => {
+        const item = document.createElement("li");
+        item.textContent = sample.title;
+        styles.append(item);
+      });
+      if (flower.styles.length > 3) {
+        const more = document.createElement("li");
+        more.textContent = `+ ${flower.styles.length - 3} mẫu`;
+        styles.append(more);
+      }
+    } else {
+      styles = document.createElement("p");
+      styles.className = "home-flower-placeholder";
+      styles.textContent = flower.description;
     }
 
     const link = document.createElement("a");
     link.href = `mau-hoa.html#${flower.id}`;
     link.innerHTML = 'Xem các kiểu mẫu <span aria-hidden="true">↗</span>';
-    card.append(top, photoLink, title, styles, link);
+    card.append(top);
+    if (photoLink) card.append(photoLink);
+    card.append(title, styles, link);
     list.append(card);
   });
 }
@@ -214,7 +229,7 @@ function renderShopFlowerCatalog() {
       link.href = `#${flower.id}`;
       link.append(document.createTextNode(flower.name));
       const count = document.createElement("span");
-      count.textContent = `${flower.styles.length} mẫu`;
+      count.textContent = flower.styles.length ? `${flower.styles.length} mẫu` : "Ảnh sắp có";
       link.append(count);
       item.append(link);
       categoryList.append(item);

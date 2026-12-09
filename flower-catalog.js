@@ -15,7 +15,14 @@ const flowerCatalog = [
       { title: "Calla Lily trắng phối lá xanh", images: ["1796379890959_1898307300997646355_1898307300997646355_b2f0f110e47ff35f1e40ce4a16a68661.jpg"] },
       { title: "Calla Lily hồng phối hoa phụ và cỏ lau", images: ["1796379890966_1898307300997646355_1898307300997646355_48b4817394fab529a321e193372c50db.jpg"] },
       { title: "Calla Lily đỏ dáng tự nhiên", images: ["1796379891005_1898307300997646355_1898307300997646355_d8a781b2e4fd183735eff7e9e6288957.jpg"] },
-      { title: "Calla Lily trắng dáng bó dài", images: ["1796380608887_1898307300997646355_1898307300997646355_684daf672b8bcb6aeaefa3f5a389714e.jpg"] }
+      { title: "Calla Lily trắng dáng bó dài", images: ["1796380608887_1898307300997646355_1898307300997646355_684daf672b8bcb6aeaefa3f5a389714e.jpg"] },
+      { title: "Calla Lily hồng bó cầm tay", images: ["calla%20lily/1796814001989_1898307300997646355_1898307300997646355_4d35a817bd9125cd82b191922f531375.jpg"] },
+      { title: "Calla Lily hồng phối hoa phụ", images: ["calla%20lily/1796814002011_1898307300997646355_1898307300997646355_f5f2fc78ea41518e15f51c597ccafcd9.jpg"] },
+      { title: "Calla Lily tím dáng bó", images: ["calla%20lily/1796814002030_1898307300997646355_1898307300997646355_f5377ae66751637d6e0d4359ed6b97f7.jpg"] },
+      { title: "Calla Lily đỏ tía dáng thác đổ", images: ["calla%20lily/1796814002044_1898307300997646355_1898307300997646355_608fdc1907d559c4ccc5c66739f587fe.jpg"] },
+      { title: "Calla Lily đỏ dáng bó", images: ["calla%20lily/1796814002057_1898307300997646355_1898307300997646355_b22d34fc52d7b9ff25379ac46f1a22ee.jpg"] },
+      { title: "Calla Lily tím trầm phối ngọc", images: ["hoadialang/1796813963813_1898307300997646355_1898307300997646355_5eab656be7cd03388b84dd63c8c04a9d.jpg"] },
+      { title: "Calla Lily tím dáng thác đổ", images: ["hoadialang/1796813963828_1898307300997646355_1898307300997646355_2bf34d1427929c90b3a9fcd0841312c0.jpg"] }
     ]
   },
   {
@@ -82,6 +89,19 @@ const flowerCatalog = [
     ]
   },
   {
+    key: "cymbidium",
+    id: "cymbidium-section",
+    name: "Hoa địa lan",
+    description: "Các mẫu hoa cưới với địa lan làm điểm nhấn.",
+    styles: [
+      { title: "Địa lan đỏ dáng thác đổ", images: ["hoadialang/1796813963766_1898307300997646355_1898307300997646355_7004c2686147f581a50d40018627d5a8.jpg"] },
+      { title: "Địa lan đỏ trầm phối hoa phụ", images: ["hoadialang/1796813963795_1898307300997646355_1898307300997646355_5209be5e40eb661be136a4c1340fe896.jpg"] },
+      { title: "Địa lan hồng thanh lịch", images: ["hoadialang/1796813963842_1898307300997646355_1898307300997646355_d16d08834446a64de752d50500a7c341.jpg"] },
+      { title: "Địa lan trắng phối sắc hồng", images: ["hoadialang/1796813963852_1898307300997646355_1898307300997646355_1c6f42e982f463d6b1ee6045e4e35e9b.jpg"] },
+      { title: "Địa lan hồng phối cành trang trí", images: ["hoadialang/1796813963860_1898307300997646355_1898307300997646355_ed2a8d522fca5d040356e3e93e9e10bf.jpg"] }
+    ]
+  },
+  {
     key: "ranunculus",
     id: "ranunculus-section",
     name: "Hoa mao lương",
@@ -126,7 +146,8 @@ const flowerCatalog = [
       { title: "Calla Lily tím phối lan trắng", images: ["hoaphoi/1796813597598_1898307300997646355_1898307300997646355_6773bf319236c3ff0ce591c2e5c3982d.jpg"] },
       { title: "Bó hoa phối tông đỏ trầm", images: ["hoaphoi/1796813597623_1898307300997646355_1898307300997646355_ac36ff64411916d328d8a2eeb0c7a95c.jpg"] },
       { title: "Bó hoa phối đỏ và tím", images: ["hoaphoi/1796813597641_1898307300997646355_1898307300997646355_f5ae942477db10246654384a7711a7a0.jpg"] },
-      { title: "Calla Lily hồng phối sắc đỏ", images: ["hoaphoi/1796813597655_1898307300997646355_1898307300997646355_0d0bb70b90491e443d6526f28dc81cb8.jpg"] }
+      { title: "Calla Lily hồng phối sắc đỏ", images: ["hoaphoi/1796813597655_1898307300997646355_1898307300997646355_0d0bb70b90491e443d6526f28dc81cb8.jpg"] },
+      { title: "Địa lan phối Calla Lily và hoa phụ", images: ["hoadialang/1796813963868_1898307300997646355_1898307300997646355_99d82230077154b0e6fbce273d0ddc3e.jpg"] }
     ]
   }
 ];
